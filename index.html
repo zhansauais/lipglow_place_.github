@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Помады & Тинты</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #faf7f8;
+            color: #333;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 20px;
+            background: #f2d6dc;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+        }
+
+        header p {
+            font-size: 18px;
+            opacity: 0.8;
+        }
+
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 30px;
+            padding: 40px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 16px;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+            padding: 20px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+        }
+
+        .card img {
+            max-width: 100%;
+            border-radius: 12px;
+        }
+
+        .card h3 {
+            margin: 15px 0 10px;
+            font-size: 20px;
+        }
+
+        .card p {
+            font-size: 15px;
+            opacity: 0.75;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #f2d6dc;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Мир помад</h1>
+    <p>Любимые оттенки, текстуры и стиль</p>
+</header>
+
+<section class="gallery">
+    <div class="card">
+        <img src="1.jpg" alt="Помада Rom&nd">
+        <h3>Классическая помада</h3>
+        <p>Матовая текстура и насыщенный цвет</p>
+    </div>
+
+    <div class="card">
+        <img src="2.jpg" alt="Rom&nd Juicy Lasting Tint">
+        <h3>Juicy Lasting Tint</h3>
+        <p>Глянцевый эффект и стойкое покрытие</p>
+    </div>
+
+    <div class="card">
+        <img src="3.jpg" alt="Influence Volume Shot">
+        <h3>Volume Shot</h3>
+        <p>Объём, блеск и ухаживающая формула</p>
+    </div>
+</section>
+
+<footer>
+    © 2025 Сайт о помадах
+</footer>
+
+</body>
+</html>
